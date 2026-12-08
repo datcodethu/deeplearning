@@ -5,7 +5,7 @@ Cùng đáp án, 15 nhóm AudioSet và phép tính micro-average. Chọn ngưỡ
 | Cấu hình | Ngưỡng | Precision | Recall | F1 | Khoảng đúng | Forward ms/tệp | Xử lý ms/tệp | VRAM tensor đỉnh | RAM đỉnh |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | AST 4/2 (trước) | 0.025 | 77.8% | 67.1% | 72.1% | 35/68 | 254.5 | 390.6 | 289.2 MiB | 1077.0 MiB |
-| AST + CNN14, 4/2 và 2/1 (thử) | 0.080 | 96.0% | 65.8% | 78.0% | 38/68 | 421.4 | 585.5 | 435.2 MiB | 1495.8 MiB |
+| AST + CNN14, 4/2 và 2/1 (thử) | 0.080 | 96.0% | 65.8% | 78.0% | 38/68 | 230.4 | 279.3 | 435.2 MiB | 1472.9 MiB |
 
 Thời gian xử lý gồm đọc, đặc trưng và suy luận, chưa gồm vẽ biểu đồ. Forward gồm lượt đầu; cả hai đo trên RTX 4050 FP16.
 
@@ -71,26 +71,26 @@ Cổng triển khai yêu cầu Precision >85%, F1 >78%, cả hai tăng tối thi
 
 | Tệp | Nhóm | Đúng | Thừa trong 15 nhóm | Thiếu | Khoảng phát hiện | Cửa sổ | Forward ms |
 |---|---|---|---|---|---:|---:|---:|
-| simple_01_dog.wav | Simple | dog | — | — | — | 6 | 664.8 |
-| simple_02_siren.wav | Simple | siren | — | — | — | 6 | 147.7 |
-| simple_03_rain.wav | Simple | rain | — | — | — | 6 | 116.3 |
-| simple_04_glass_breaking.wav | Simple | glass_breaking | — | — | — | 6 | 100.7 |
-| simple_05_keyboard.wav | Simple | keyboard_typing | — | — | — | 6 | 85.8 |
-| complex_01.wav | A | car_horn; dog; rain | — | footsteps; wind | 3/5 | 31 | 780.8 |
-| complex_02.wav | A | glass_breaking; pouring_water; siren | — | clapping; keyboard_typing | 2/5 | 34 | 646.0 |
-| complex_03.wav | A | cat; chirping_birds; crying_baby; rain; thunderstorm | dog | — | 5/5 | 30 | 509.7 |
-| complex_04.wav | A | dog; pouring_water | — | clock_alarm; footsteps; wind | 1/5 | 33 | 514.6 |
-| complex_05.wav | A | glass_breaking; keyboard_typing; siren; thunderstorm | — | clapping | 2/5 | 36 | 593.2 |
-| complex_06.wav | B | dog; rain; siren | — | car_horn; wind | 3/5 | 28 | 695.9 |
-| complex_07.wav | B | crying_baby | — | cat; glass_breaking; wind | 1/4 | 28 | 351.5 |
-| complex_08.wav | B | pouring_water | — | clapping; clock_alarm; footsteps; keyboard_typing | 0/5 | 28 | 347.3 |
-| complex_09.wav | B | car_horn; chirping_birds; glass_breaking; thunderstorm | — | — | 4/4 | 28 | 361.6 |
-| complex_10.wav | B | crying_baby; dog; rain; siren | — | keyboard_typing | 4/5 | 28 | 373.2 |
-| complex_11.wav | C | dog; glass_breaking; rain | — | cat | 3/4 | 27 | 503.9 |
-| complex_12.wav | C | car_horn; chirping_birds; thunderstorm | — | clapping | 3/4 | 31 | 384.7 |
-| complex_13.wav | C | crying_baby | — | clock_alarm; footsteps; pouring_water | 1/4 | 34 | 418.4 |
-| complex_14.wav | C | dog; glass_breaking; siren | car_horn | wind | 3/4 | 34 | 414.4 |
-| complex_15.wav | C | cat; chirping_birds; keyboard_typing | — | footsteps | 3/4 | 36 | 418.5 |
+| simple_01_dog.wav | Simple | dog | — | — | — | 6 | 198.1 |
+| simple_02_siren.wav | Simple | siren | — | — | — | 6 | 49.1 |
+| simple_03_rain.wav | Simple | rain | — | — | — | 6 | 48.1 |
+| simple_04_glass_breaking.wav | Simple | glass_breaking | — | — | — | 6 | 46.1 |
+| simple_05_keyboard.wav | Simple | keyboard_typing | — | — | — | 6 | 46.4 |
+| complex_01.wav | A | car_horn; dog; rain | — | footsteps; wind | 3/5 | 31 | 341.9 |
+| complex_02.wav | A | glass_breaking; pouring_water; siren | — | clapping; keyboard_typing | 2/5 | 34 | 320.5 |
+| complex_03.wav | A | cat; chirping_birds; crying_baby; rain; thunderstorm | dog | — | 5/5 | 30 | 296.4 |
+| complex_04.wav | A | dog; pouring_water | — | clock_alarm; footsteps; wind | 1/5 | 33 | 294.9 |
+| complex_05.wav | A | glass_breaking; keyboard_typing; siren; thunderstorm | — | clapping | 2/5 | 36 | 330.3 |
+| complex_06.wav | B | dog; rain; siren | — | car_horn; wind | 3/5 | 28 | 284.4 |
+| complex_07.wav | B | crying_baby | — | cat; glass_breaking; wind | 1/4 | 28 | 250.0 |
+| complex_08.wav | B | pouring_water | — | clapping; clock_alarm; footsteps; keyboard_typing | 0/5 | 28 | 231.8 |
+| complex_09.wav | B | car_horn; chirping_birds; glass_breaking; thunderstorm | — | — | 4/4 | 28 | 253.1 |
+| complex_10.wav | B | crying_baby; dog; rain; siren | — | keyboard_typing | 4/5 | 28 | 246.8 |
+| complex_11.wav | C | dog; glass_breaking; rain | — | cat | 3/4 | 27 | 251.7 |
+| complex_12.wav | C | car_horn; chirping_birds; thunderstorm | — | clapping | 3/4 | 31 | 262.9 |
+| complex_13.wav | C | crying_baby | — | clock_alarm; footsteps; pouring_water | 1/4 | 34 | 281.5 |
+| complex_14.wav | C | dog; glass_breaking; siren | car_horn | wind | 3/4 | 34 | 279.5 |
+| complex_15.wav | C | cat; chirping_birds; keyboard_typing | — | footsteps | 3/4 | 36 | 293.9 |
 
 ## Sự kiện sát cuối complex_15.wav
 
@@ -110,7 +110,7 @@ Chim hót được chèn tại **00:22,5–00:25,0**.
 
 | Thiết bị | Số cửa sổ | Forward TB ms/tệp | Forward TB ms/cửa sổ | Xử lý TB ms/tệp | VRAM tensor đỉnh | VRAM dành riêng đỉnh | RAM tiến trình đỉnh |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| CUDA · NVIDIA GeForce RTX 4050 Laptop GPU · FP16 · AST + CNN14 | 496 | 421.4 | 17.0 | 585.5 | 435.2 MiB | 524.0 MiB | 1495.8 MiB |
+| CUDA · NVIDIA GeForce RTX 4050 Laptop GPU · FP16 · AST + CNN14 | 496 | 230.4 | 9.3 | 279.3 | 435.2 MiB | 524.0 MiB | 1472.9 MiB |
 
 PyTorch 2.6.0+cu124; trọng số torch.float16. Forward đồng bộ CUDA, gồm cả lần đầu, chưa gồm vẽ biểu đồ hoặc truyền qua giao diện. VRAM là thống kê bộ cấp phát PyTorch; RAM là peak working set của tiến trình, không phải tổng RAM máy.
 

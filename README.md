@@ -24,7 +24,7 @@ Yêu cầu Python 3.12 x64, driver NVIDIA tương thích CUDA 12.4 và ít nhấ
 ```powershell
 py -3.12 -m venv .venv
 $python = '.\.venv\Scripts\python.exe'
-& $python -m pip install --no-cache-dir 'torch==2.6.0+cu124' 'torchaudio==2.6.0+cu124' --index-url https://download.pytorch.org/whl/cu124
+& $python -m pip install --no-cache-dir 'torch==2.6.0+cu124' 'torchvision==0.21.0+cu124' 'torchaudio==2.6.0+cu124' --index-url https://download.pytorch.org/whl/cu124
 & $python -m pip install --no-cache-dir -r requirements.txt
 & $python -m pip check
 & $python -c "import torch; print(torch.__version__, torch.cuda.is_available()); print(torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU')"
@@ -40,8 +40,10 @@ Khi chưa có `model/`, lần chạy đầu tải trọng số vào `.cache/hugg
 1. Đọc lần lượt từng khối và chuyển về một kênh 16 kHz. MP4 dùng FFmpeg giải mã luồng âm thanh đầu tiên.
 2. Quét **đa tỷ lệ cửa sổ**: luồng **Macro** (`4,0 giây`, bước `2,0 giây`) trên âm thanh gốc để bắt âm nền dài, và luồng **Micro** (`2,0 giây`, bước `1,0 giây`, căn sát đuôi `[-2,0s:]`) gộp cực đại giữa âm thanh gốc và bản lọc giảm nền tĩnh theo khối 30 giây để tách rõ sự kiện ngắn.
 3. Trích xuất đặc trưng Kaldi log-Mel trực tiếp theo lô trên GPU/CPU và chạy song song **AST** (cắt token đệm thời gian thừa) cùng **PANNs CNN14** trong `torch.no_grad()` (CUDA FP16, tự chia lô nhỏ hơn nếu thiếu VRAM; CPU FP32 chạy từng cửa sổ), pha xác suất theo công thức `0,65 × AST + 0,35 × CNN14` rồi tổng hợp cực đại có trọng số giữa hai luồng.
-4. Lọc **ngưỡng thích ứng 2 lớp**: nhãn nền (`Rain`, `Wind`, `Thunderstorm`, `Water`, `Speech`, `Music`, `Noise`...) áp ngưỡng `2,5 × base_threshold`; nhãn sự kiện ngắn áp `base_threshold` kèm **độ nổi bật cục bộ** (`prob > median + 0,04`, miễn trừ cho tín hiệu kéo dài có `median ≥ 1,5 × base_threshold`). Dòng thời gian dùng ngưỡng duy trì (`0,5×`), gộp các cửa sổ giao nhau và phân trang 24 khoảng. Mặc định hiển thị 8 nhãn tổng hợp và dùng ngưỡng **0,080** từ `evaluation-settings.json`.
-5. Matplotlib vẽ dạng sóng toàn tệp với các biên độ đỉnh đã thu gọn và phổ Mel của tối đa 30 giây đầu. Biểu đồ được đóng sau khi xuất ảnh.
+4. Lọc **ngưỡng thích ứng 2 lớp**: nhãn nền (`Rain`, `Wind`, `Thunderstorm`, `Water`, `Speech`, `Music`, `Noise`...) áp ngưỡng `2,5 × base_threshold`; nhãn sự kiện ngắn áp `base_threshold` kèm **độ nổi bật cục bộ** (`prob > median + 0,04`, miễn trừ cho tín hiệu kéo dài có `median ≥ 1,5 × base_threshold`). Dòng thời gian dùng ngưỡng duy trì (`0,5×`), gộp các cửa sổ giao nhau và hiển thị trực quan bằng **biểu đồ Gantt** kèm bảng phân trang 24 khoảng. Mặc định hiển thị 8 nhãn tổng hợp và dùng ngưỡng **0,080** từ `evaluation-settings.json`.
+5. **Hậu xử lý gộp nhãn theo ngữ nghĩa (`label_consolidation.py`):** Ẩn nhãn cha trừu tượng (`Động vật`, `Phương tiện`, `Âm thanh chất lỏng`, `Im lặng`...) khi có nhãn con cụ thể, và gom 30 cụm đồng nghĩa tiếng Việt (ví dụ rút 8 dòng lặp của `simple_01_dog.wav` thành 1 dòng `Tiếng chó sủa` duy nhất). Có thể bật/tắt tức thì bằng checkbox trên giao diện mà không ảnh hưởng điểm chấm `evaluate.py`.
+6. **Giám sát Video & cảnh báo té ngã đa phương thức (`fall_monitor.py`):** Tab `🚨 Giám sát Video (Té ngã - Audio + YOLO)` áp dụng cơ chế **Audio-Triggered Vision** — chỉ gọi `YOLOv8n-pose` (lazy-load vào `model/yolov8n-pose.pt`) tại các mốc trước/sau âm thanh va đập/la hét (kèm luồng dự phòng quét `0,8s/khung` cho té ngã im lặng), đối chiếu chéo 4 mức (`danger`, `warning`, `info`, `safe`) và tự động đẩy cảnh báo kèm ảnh khung xương về điện thoại qua `ntfy.sh` (`urllib.request`, `timeout=5s`).
+7. Matplotlib vẽ dạng sóng toàn tệp với các biên độ đỉnh đã thu gọn và phổ Mel của tối đa 30 giây đầu. Biểu đồ được đóng sau khi xuất ảnh.
 
 **Suy luận mô hình** là thời gian forward, có đồng bộ CUDA. **Giải mã + đặc trưng + suy luận** bao gồm đọc âm thanh, tiền xử lý và trả điểm, chưa gồm vẽ biểu đồ hay thời gian truyền qua trình duyệt. Lần đầu vẽ biểu đồ có thể lâu hơn.
 
@@ -57,11 +59,11 @@ Số đo từ [báo cáo đánh giá thực tế](EVALUATION_REPORT.md), chỉ t
 |---|---:|---:|---:|---:|---:|---:|---:|
 | AST 4/2 (trước) · 20 tệp | 0,150 | 96,4% | 37,0% | 53,5% | 18/68 | — | — |
 | AST 4/2 (trước) · 20 tệp | 0,025 | 77,8% | 67,1% | 72,1% | 35/68 (51,5%) | 390,6 ms | 289,2 MiB |
-| **AST + CNN14 đa tỷ lệ (mới) · 20 tệp** | **0,080** | **96,0%** | **65,8%** | **78,0%** | **38/68 (55,9%)** | **464,3 ms** | **435,2 MiB** |
+| **AST + CNN14 đa tỷ lệ (mới) · 20 tệp** | **0,080** | **96,0%** | **65,8%** | **78,0%** | **38/68 (55,9%)** | **279,3 ms** | **435,2 MiB** |
 | AST 4/2 (trước) · 8 tệp đối chiếu | 0,025 | 80,0% | 69,0% | 74,1% | 14/27 (51,9%) | — | — |
 | **AST + CNN14 đa tỷ lệ (mới) · 8 tệp đối chiếu** | **0,080** | **95,7%** | **75,9%** | **84,6%** | **17/27 (63,0%)** | — | — |
 
-Trên RTX 4050 FP16, 496 cửa sổ (Macro 4/2s + Micro 2/1s) đạt trung bình **361,6 ms forward/tệp** (gồm cả lượt đầu), tương đương **14,6 ms/cửa sổ**. Giải mã, đặc trưng (Kaldi fbank theo lô trên GPU) và suy luận trung bình **464,3 ms/tệp** (< 600 ms/tệp). VRAM tensor đỉnh **435,2 MiB** (524,0 MiB reserved) và RAM tiến trình đỉnh **1.558 MiB**. Số đo không gồm vẽ biểu đồ và truyền qua trình duyệt.
+Trên RTX 4050 FP16, 496 cửa sổ (Macro 4/2s + Micro 2/1s) đạt trung bình **279,3 ms xử lý trọn luồng/tệp** (nhanh hơn cả bản AST đơn cũ `390,6 ms/tệp` nhờ Kaldi fbank theo lô trên GPU và khởi tạo nhân CUDA lúc nạp mô hình). VRAM tensor đỉnh **435,2 MiB** (524,0 MiB reserved / 6.144 MiB). Số đo không gồm vẽ biểu đồ và truyền qua trình duyệt.
 
 ```powershell
 .\.venv\Scripts\python.exe evaluate.py

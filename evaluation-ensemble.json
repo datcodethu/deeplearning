@@ -10,13 +10,13 @@
   ],
   "peak_vram_mib": 435.21240234375,
   "peak_reserved_mib": 524.0,
-  "peak_rss_mib": 1495.75,
+  "peak_rss_mib": 1472.8984375,
   "records": {
     "simple_01_dog.wav": {
       "duration": 5.0,
       "windows": 6,
-      "ms": 664.8024000023725,
-      "processing_ms": 722.1260000005714,
+      "ms": 198.11230000050273,
+      "processing_ms": 224.292200000491,
       "scales": [
         [
           [
@@ -393,8 +393,8 @@
     "simple_02_siren.wav": {
       "duration": 5.0,
       "windows": 6,
-      "ms": 147.70660000067437,
-      "processing_ms": 170.321800000238,
+      "ms": 49.058799999329494,
+      "processing_ms": 59.44189999900118,
       "scales": [
         [
           [
@@ -771,8 +771,8 @@
     "simple_03_rain.wav": {
       "duration": 5.0,
       "windows": 6,
-      "ms": 116.26199999773235,
-      "processing_ms": 134.4838000004529,
+      "ms": 48.13859999740089,
+      "processing_ms": 58.206400000926806,
       "scales": [
         [
           [
@@ -1149,8 +1149,8 @@
     "simple_04_glass_breaking.wav": {
       "duration": 5.0,
       "windows": 6,
-      "ms": 100.68870000031893,
-      "processing_ms": 119.9159999996482,
+      "ms": 46.08430000189401,
+      "processing_ms": 57.85999999898195,
       "scales": [
         [
           [
@@ -1527,8 +1527,8 @@
     "simple_05_keyboard.wav": {
       "duration": 5.0,
       "windows": 6,
-      "ms": 85.82310000019788,
-      "processing_ms": 103.33239999999932,
+      "ms": 46.35159999997995,
+      "processing_ms": 54.77040000005218,
       "scales": [
         [
           [
@@ -1905,8 +1905,8 @@
     "complex_01.wav": {
       "duration": 22.0,
       "windows": 31,
-      "ms": 780.7551000023523,
-      "processing_ms": 1917.436899999302,
+      "ms": 341.9197000002896,
+      "processing_ms": 897.0953999996709,
       "scales": [
         [
           [
@@ -3433,8 +3433,8 @@
     "complex_02.wav": {
       "duration": 24.0,
       "windows": 34,
-      "ms": 645.9528999985196,
-      "processing_ms": 908.5693999986688,
+      "ms": 320.5225999972754,
+      "processing_ms": 362.30999999861524,
       "scales": [
         [
           [
@@ -5099,8 +5099,8 @@
     "complex_03.wav": {
       "duration": 21.0,
       "windows": 30,
-      "ms": 509.66519999747106,
-      "processing_ms": 740.6338999990112,
+      "ms": 296.4172999982111,
+      "processing_ms": 321.5404000002309,
       "scales": [
         [
           [
@@ -6581,8 +6581,8 @@
     "complex_04.wav": {
       "duration": 23.0,
       "windows": 33,
-      "ms": 514.6030999985669,
-      "processing_ms": 783.6315000004106,
+      "ms": 294.8558000043704,
+      "processing_ms": 323.2817999996769,
       "scales": [
         [
           [
@@ -8201,8 +8201,8 @@
     "complex_05.wav": {
       "duration": 25.0,
       "windows": 36,
-      "ms": 593.2344000011653,
-      "processing_ms": 856.5325999989,
+      "ms": 330.3312999978516,
+      "processing_ms": 359.9121000006562,
       "scales": [
         [
           [
@@ -9959,8 +9959,8 @@
     "complex_06.wav": {
       "duration": 20.0,
       "windows": 28,
-      "ms": 695.8712999985437,
-      "processing_ms": 930.9079000013298,
+      "ms": 284.3914000004588,
+      "processing_ms": 309.289800001352,
       "scales": [
         [
           [
@@ -11349,8 +11349,8 @@
     "complex_07.wav": {
       "duration": 20.0,
       "windows": 28,
-      "ms": 351.52820000075735,
-      "processing_ms": 445.4141999995045,
+      "ms": 249.96680000185734,
+      "processing_ms": 270.003399999041,
       "scales": [
         [
           [
@@ -12739,8 +12739,8 @@
     "complex_08.wav": {
       "duration": 20.0,
       "windows": 28,
-      "ms": 347.2799999999552,
-      "processing_ms": 410.81499999927473,
+      "ms": 231.8042000024434,
+      "processing_ms": 253.06950000049255,
       "scales": [
         [
           [
@@ -14129,8 +14129,8 @@
     "complex_09.wav": {
       "duration": 20.0,
       "windows": 28,
-      "ms": 361.57599999933154,
-      "processing_ms": 414.15450000022247,
+      "ms": 253.1455999978789,
+      "processing_ms": 282.3073999988992,
       "scales": [
         [
           [
@@ -15519,8 +15519,8 @@
     "complex_10.wav": {
       "duration": 20.0,
       "windows": 28,
-      "ms": 373.19600000046194,
-      "processing_ms": 447.2632999986672,
+      "ms": 246.84119999801624,
+      "processing_ms": 268.78039999974135,
       "scales": [
         [
           [
@@ -16909,8 +16909,8 @@
     "complex_11.wav": {
       "duration": 19.0,
       "windows": 27,
-      "ms": 503.8668000015605,
-      "processing_ms": 704.641399999673,
+      "ms": 251.72100000054343,
+      "processing_ms": 270.17830000113463,
       "scales": [
         [
           [
@@ -18253,8 +18253,8 @@
     "complex_12.wav": {
       "duration": 22.0,
       "windows": 31,
-      "ms": 384.6590999983164,
-      "processing_ms": 443.68589999976393,
+      "ms": 262.9013000023406,
+      "processing_ms": 285.8507000000827,
       "scales": [
         [
           [
@@ -19781,8 +19781,8 @@
     "complex_13.wav": {
       "duration": 24.0,
       "windows": 34,
-      "ms": 418.4438999982376,
-      "processing_ms": 484.3367000012222,
+      "ms": 281.4908000000287,
+      "processing_ms": 303.5632999999507,
       "scales": [
         [
           [
@@ -21447,8 +21447,8 @@
     "complex_14.wav": {
       "duration": 24.0,
       "windows": 34,
-      "ms": 414.4263000016508,
-      "processing_ms": 471.93870000046445,
+      "ms": 279.4826999997895,
+      "processing_ms": 304.8097000009875,
       "scales": [
         [
           [
@@ -23113,8 +23113,8 @@
     "complex_15.wav": {
       "duration": 25.0,
       "windows": 36,
-      "ms": 418.5384999982489,
-      "processing_ms": 500.75939999987895,
+      "ms": 293.9074000023538,
+      "processing_ms": 318.492200000037,
       "scales": [
         [
           [
