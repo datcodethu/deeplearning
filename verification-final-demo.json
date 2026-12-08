@@ -1,0 +1,28 @@
+{
+  "http": 200,
+  "threshold": 0.025,
+  "device": "CUDA FP16",
+  "results": [
+    {
+      "button": "Đơn nhãn · Chó sủa",
+      "length": "5,00 giây",
+      "passed": true
+    },
+    {
+      "button": "Kịch bản A · Mưa và gió",
+      "length": "22,00 giây",
+      "passed": true
+    },
+    {
+      "button": "Kịch bản B · Chồng nhiều âm",
+      "length": "20,00 giây",
+      "passed": true
+    },
+    {
+      "button": "Kịch bản C · Tiếng chim cuối tệp",
+      "length": "25,00 giây",
+      "passed": true
+    }
+  ],
+  "browser_errors": []
+}

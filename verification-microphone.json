@@ -1,0 +1,7 @@
+{
+  "source": "Edge synthetic microphone from existing WAV",
+  "clickedRecordAndStop": true,
+  "predicted": true,
+  "defaultCount": 5,
+  "metrics": "Thiết bị\nCUDA · NVIDIA GeForce RTX 4050 Laptop GPU · FP16\nSuy luận mô hình\n226.8 ms\nGiải mã + đặc trưng + suy luận\n303.7 ms\nĐộ dài âm thanh\n4.26 s đã phân tích"
+}

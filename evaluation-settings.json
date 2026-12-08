@@ -1,0 +1,6 @@
+{
+  "threshold": 0.08,
+  "ensemble": true,
+  "trial_threshold": 0.08,
+  "short_tokens": true
+}

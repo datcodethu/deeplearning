@@ -1,0 +1,54 @@
+{
+  "http": 200,
+  "audio_sources": [
+    "upload",
+    "microphone"
+  ],
+  "format": "WAV uploaded via Gradio",
+  "plots": 2,
+  "metrics": "   Thiết bị  CUDA · NVIDIA GeForce RTX 4050 Laptop GPU · FP16    Suy luận mô hình  196.9 ms    Giải mã + đặc trưng + suy luận  325.6 ms    Độ dài âm thanh  5.00 s đã phân tích   ",
+  "default_labels": [
+    [
+      "Rain on surface",
+      "68.8%"
+    ],
+    [
+      "Rain",
+      "61.7%"
+    ],
+    [
+      "Raindrop",
+      "39.1%"
+    ]
+  ],
+  "lower_threshold_labels": [
+    [
+      "Rain on surface",
+      "68.8%"
+    ],
+    [
+      "Rain",
+      "61.7%"
+    ],
+    [
+      "Raindrop",
+      "39.1%"
+    ],
+    [
+      "Animal",
+      "15.0%"
+    ],
+    [
+      "Bow-wow",
+      "11.4%"
+    ],
+    [
+      "Domestic animals, pets",
+      "8.1%"
+    ],
+    [
+      "Dog",
+      "6.3%"
+    ]
+  ]
+}

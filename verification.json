@@ -1,0 +1,66 @@
+{
+  "source_audio": [
+    "5-203128-A-0.wav",
+    "5-181766-A-10.wav"
+  ],
+  "prepared_input": "mix of two real clips",
+  "device": "CUDA · NVIDIA GeForce RTX 4050 Laptop GPU · FP16",
+  "torch": "2.6.0+cu124",
+  "model_dtype": "torch.float16",
+  "class_count": 527,
+  "first_forward_ms": 1357.99,
+  "warm_forward_ms": {
+    "runs": 12,
+    "mean": 35.76,
+    "p50": 32.31,
+    "p95": 55.55
+  },
+  "warm_processing_ms_mean": 58.83,
+  "top5": [
+    [
+      "Rain on surface",
+      0.6917057037353516
+    ],
+    [
+      "Rain",
+      0.6281793713569641
+    ],
+    [
+      "Raindrop",
+      0.3832949697971344
+    ],
+    [
+      "Animal",
+      0.14608724415302277
+    ],
+    [
+      "Bow-wow",
+      0.10951516032218933
+    ]
+  ],
+  "scores_at_default_threshold": 3,
+  "total_sigmoid_score": 2.386,
+  "codecs_seconds": {
+    "wav": 5.0,
+    "flac": 5.0,
+    "ogg": 5.0,
+    "mp3": 5.0
+  },
+  "invalid_cases": [
+    "empty",
+    "too short",
+    "unsupported codec"
+  ],
+  "plots_size": [
+    [
+      828,
+      316
+    ],
+    [
+      828,
+      316
+    ]
+  ],
+  "peak_process_rss_mib": 1027.2,
+  "peak_torch_allocated_vram_mib": 203.7
+}

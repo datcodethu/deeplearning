@@ -1,0 +1,64 @@
+{
+  "source_audio": [
+    "5-203128-A-0.wav"
+  ],
+  "prepared_input": "single clip",
+  "device": "CPU · FP32",
+  "torch": "2.6.0+cu124",
+  "model_dtype": "torch.float32",
+  "class_count": 527,
+  "first_forward_ms": 5450.53,
+  "warm_forward_ms": {
+    "runs": 2,
+    "mean": 3804.35,
+    "p50": 3804.35,
+    "p95": 4009.7
+  },
+  "warm_processing_ms_mean": 3821.81,
+  "top5": [
+    [
+      "Dog",
+      0.7653303146362305
+    ],
+    [
+      "Animal",
+      0.7501886487007141
+    ],
+    [
+      "Bark",
+      0.6288419365882874
+    ],
+    [
+      "Domestic animals, pets",
+      0.5988689064979553
+    ],
+    [
+      "Bow-wow",
+      0.32986441254615784
+    ]
+  ],
+  "scores_at_default_threshold": 5,
+  "total_sigmoid_score": 3.5521,
+  "codecs_seconds": {
+    "wav": 5.0,
+    "flac": 5.0,
+    "ogg": 5.0,
+    "mp3": 5.0
+  },
+  "invalid_cases": [
+    "empty",
+    "too short",
+    "unsupported codec"
+  ],
+  "plots_size": [
+    [
+      828,
+      316
+    ],
+    [
+      828,
+      316
+    ]
+  ],
+  "peak_process_rss_mib": 849.9
+}

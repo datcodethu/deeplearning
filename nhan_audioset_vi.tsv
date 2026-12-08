@@ -1,0 +1,527 @@
+0	Tiếng nói
+1	Giọng nam nói
+2	Giọng nữ nói
+3	Trẻ em nói
+4	Trò chuyện
+5	Kể chuyện, độc thoại
+6	Tiếng bập bẹ
+7	Giọng nói tổng hợp
+8	Tiếng hét
+9	Tiếng quát vang
+10	Tiếng hú reo
+11	Tiếng la lớn
+12	Tiếng hô xung trận
+13	Trẻ em la hét
+14	Tiếng thét chói tai
+15	Tiếng thì thầm
+16	Tiếng cười
+17	Em bé cười
+18	Tiếng cười khúc khích
+19	Tiếng cười khẩy
+20	Tiếng cười sảng khoái
+21	Tiếng cười khe khẽ
+22	Tiếng khóc, nức nở
+23	Em bé khóc
+24	Tiếng thút thít
+25	Tiếng khóc than, rên rỉ
+26	Tiếng thở dài
+27	Tiếng hát
+28	Hợp xướng
+29	Lối hát đổi giọng qua lại
+30	Tiếng xướng nhịp
+31	Tiếng tụng chú
+32	Giọng nam hát
+33	Giọng nữ hát
+34	Trẻ em hát
+35	Giọng hát tổng hợp
+36	Hát nói theo nhịp rap
+37	Tiếng ngân nga
+38	Tiếng rên
+39	Tiếng hừ
+40	Tiếng huýt sáo
+41	Tiếng thở
+42	Tiếng thở khò khè
+43	Tiếng ngáy
+44	Tiếng hớp hơi
+45	Tiếng thở hổn hển
+46	Tiếng khịt mũi mạnh
+47	Tiếng ho
+48	Tiếng hắng giọng
+49	Tiếng hắt hơi
+50	Tiếng hít mũi
+51	Tiếng chạy
+52	Tiếng kéo lê chân
+53	Tiếng bước chân
+54	Tiếng nhai
+55	Tiếng cắn
+56	Tiếng súc họng
+57	Tiếng bụng réo
+58	Tiếng ợ
+59	Tiếng nấc cụt
+60	Tiếng xì hơi
+61	Âm thanh tạo bằng tay
+62	Tiếng búng tay
+63	Tiếng vỗ tay
+64	Tiếng tim đập
+65	Tiếng thổi ở tim
+66	Tiếng reo hò
+67	Tiếng vỗ tay tán thưởng
+68	Tiếng chuyện trò râm ran
+69	Âm thanh đám đông
+70	Tiếng người ồn ào
+71	Trẻ em chơi đùa
+72	Động vật
+73	Vật nuôi, thú cưng
+74	Chó
+75	Tiếng chó sủa
+76	Tiếng chó sủa ngắn, cao
+77	Tiếng tru
+78	Tiếng sủa gâu gâu
+79	Tiếng gầm gừ
+80	Tiếng chó rên ư ử
+81	Mèo
+82	Tiếng mèo rừ rừ
+83	Tiếng mèo kêu meo meo
+84	Tiếng rít đe dọa
+85	Tiếng mèo gào
+86	Gia súc và vật nuôi làm việc
+87	Ngựa
+88	Tiếng vó ngựa lộp cộp
+89	Tiếng ngựa hí
+90	Bò và động vật họ bò
+91	Tiếng bò rống
+92	Chuông đeo cổ bò
+93	Heo
+94	Tiếng heo kêu ụt ịt
+95	Dê
+96	Tiếng dê hoặc cừu be be
+97	Cừu
+98	Gia cầm
+99	Gà, gà trống
+100	Tiếng gà cục tác
+101	Tiếng gà trống gáy
+102	Gà tây
+103	Tiếng gà tây kêu
+104	Vịt
+105	Tiếng vịt kêu cạp cạp
+106	Ngỗng
+107	Tiếng ngỗng kêu
+108	Động vật hoang dã
+109	Động vật họ mèo gầm như sư tử, hổ
+110	Tiếng gầm vang
+111	Chim
+112	Tiếng chim gọi, chim hót
+113	Tiếng chim líu lo
+114	Tiếng chim kêu chói tai
+115	Chim bồ câu
+116	Tiếng chim gù
+117	Quạ
+118	Tiếng quạ kêu
+119	Cú
+120	Tiếng cú kêu
+121	Tiếng chim vỗ cánh
+122	Động vật họ chó, chó sói
+123	Loài gặm nhấm, chuột
+124	Chuột nhắt
+125	Tiếng chân nhỏ lộp độp
+126	Côn trùng
+127	Dế
+128	Muỗi
+129	Ruồi, ruồi nhà
+130	Tiếng vo ve
+131	Ong, ong bắp cày
+132	Ếch
+133	Tiếng ếch kêu ộp ộp
+134	Rắn
+135	Tiếng đuôi rắn rung
+136	Tiếng cá voi giao tiếp
+137	Âm nhạc
+138	Nhạc cụ
+139	Nhạc cụ dây gảy
+140	Đàn ghi-ta
+141	Đàn ghi-ta điện
+142	Đàn ghi-ta trầm
+143	Đàn ghi-ta mộc
+144	Đàn ghi-ta dùng thanh trượt
+145	Kỹ thuật gõ dây đàn ghi-ta
+146	Tiếng quạt dây đàn
+147	Đàn banjo
+148	Đàn sitar
+149	Đàn mandolin
+150	Đàn dây gảy kiểu zither
+151	Đàn ukulele
+152	Nhạc cụ phím
+153	Đàn dương cầm
+154	Đàn dương cầm điện
+155	Đàn oóc-gan
+156	Đàn oóc-gan điện tử
+157	Đàn oóc-gan Hammond
+158	Đàn tổng hợp âm thanh
+159	Thiết bị phát mẫu âm thanh
+160	Đàn clavecin
+161	Nhạc cụ gõ
+162	Bộ trống
+163	Máy tạo nhịp trống
+164	Trống
+165	Trống lẫy
+166	Tiếng gõ đồng thời mặt và vành trống
+167	Tiếng vê trống
+168	Trống trầm
+169	Trống định âm
+170	Trống tabla
+171	Chũm chọe
+172	Cặp chũm chọe đạp chân
+173	Khối gõ bằng gỗ
+174	Trống lục lạc
+175	Nhạc cụ lắc
+176	Lục lạc maraca
+177	Cồng, chiêng
+178	Chuông ống
+179	Nhạc cụ gõ bằng dùi
+180	Đàn gõ thanh gỗ
+181	Đàn gõ thanh kim loại giọng cao
+182	Đàn gõ thanh kim loại có tiếng rung
+183	Trống thép
+184	Dàn nhạc giao hưởng
+185	Nhạc cụ hơi bằng đồng
+186	Kèn cor
+187	Kèn trumpet
+188	Kèn trombone
+189	Nhạc cụ dây kéo bằng vĩ
+190	Bè nhạc cụ dây
+191	Đàn vĩ cầm
+192	Kỹ thuật gảy dây trên đàn dây kéo
+193	Đàn hồ cầm
+194	Đàn contrabass
+195	Nhạc cụ hơi, bộ hơi gỗ
+196	Sáo
+197	Kèn saxophone
+198	Kèn clarinet
+199	Đàn hạc
+200	Chuông
+201	Chuông nhà thờ
+202	Chuông lục lạc
+203	Chuông xe đạp
+204	Âm thoa
+205	Tiếng chuông ngân
+206	Chuông gió
+207	Tiếng nhiều chuông đánh theo hoán vị
+208	Kèn harmonica
+209	Đàn xếp
+210	Kèn túi
+211	Kèn ống didgeridoo
+212	Kèn sừng shofar
+213	Đàn điện tử theremin
+214	Chuông xoay
+215	Tiếng rê đĩa của người phối nhạc
+216	Nhạc đại chúng
+217	Nhạc hip-hop
+218	Tạo nhịp trống bằng miệng
+219	Nhạc rock
+220	Nhạc rock kim loại nặng
+221	Nhạc punk rock
+222	Nhạc rock grunge
+223	Nhạc rock tiến bộ
+224	Nhạc rock and roll
+225	Nhạc rock ảo giác
+226	Nhạc R&B
+227	Nhạc soul
+228	Nhạc reggae
+229	Nhạc đồng quê
+230	Nhạc jazz điệu swing
+231	Nhạc đồng quê bluegrass
+232	Nhạc funk
+233	Nhạc dân gian
+234	Âm nhạc Trung Đông
+235	Nhạc jazz
+236	Nhạc disco
+237	Nhạc cổ điển
+238	Nhạc kịch opera
+239	Nhạc điện tử
+240	Nhạc điện tử house
+241	Nhạc điện tử techno
+242	Nhạc điện tử dubstep
+243	Nhạc điện tử trống và âm trầm
+244	Nhạc điện tử electronica
+245	Nhạc khiêu vũ điện tử
+246	Nhạc không gian
+247	Nhạc điện tử trance
+248	Âm nhạc Mỹ Latinh
+249	Nhạc salsa
+250	Nhạc flamenco
+251	Nhạc blues
+252	Nhạc thiếu nhi
+253	Nhạc thư giãn thời đại mới
+254	Thanh nhạc
+255	Hát không nhạc đệm
+256	Âm nhạc châu Phi
+257	Nhạc Afrobeat
+258	Nhạc Kitô giáo
+259	Nhạc phúc âm
+260	Âm nhạc châu Á
+261	Nhạc cổ điển Nam Ấn
+262	Nhạc phim Bollywood
+263	Nhạc ska
+264	Âm nhạc truyền thống
+265	Nhạc độc lập
+266	Bài hát
+267	Nhạc nền
+268	Nhạc chủ đề
+269	Đoạn nhạc quảng cáo ngắn
+270	Nhạc phim
+271	Hát ru
+272	Nhạc trò chơi điện tử
+273	Nhạc Giáng sinh
+274	Nhạc khiêu vũ
+275	Nhạc đám cưới
+276	Nhạc vui tươi
+277	Nhạc hài hước
+278	Nhạc buồn
+279	Nhạc dịu dàng
+280	Nhạc sôi động
+281	Nhạc mang sắc thái giận dữ
+282	Nhạc rùng rợn
+283	Tiếng gió
+284	Tiếng lá xào xạc
+285	Tiếng gió lùa vào micrô
+286	Giông bão
+287	Tiếng sấm
+288	Tiếng nước
+289	Tiếng mưa
+290	Tiếng giọt mưa
+291	Tiếng mưa rơi trên bề mặt
+292	Tiếng suối chảy
+293	Tiếng thác nước
+294	Âm thanh đại dương
+295	Tiếng sóng biển
+296	Tiếng hơi nước
+297	Tiếng ọc ọc
+298	Tiếng lửa cháy
+299	Tiếng lách tách
+300	Phương tiện
+301	Thuyền và phương tiện đường thủy
+302	Thuyền buồm
+303	Thuyền chèo, xuồng, thuyền kayak
+304	Thuyền máy, ca nô cao tốc
+305	Tàu thủy
+306	Xe cơ giới đường bộ
+307	Ô tô
+308	Tiếng còi xe
+309	Tiếng còi ngắn
+310	Tiếng báo động ô tô
+311	Tiếng cửa kính ô tô lên xuống bằng điện
+312	Tiếng xe trượt bánh
+313	Tiếng lốp xe rít
+314	Tiếng ô tô chạy qua
+315	Xe đua, đua ô tô
+316	Xe tải
+317	Tiếng phanh khí nén
+318	Tiếng còi hơi xe tải
+319	Tiếng bíp báo lùi
+320	Xe bán kem
+321	Xe buýt
+322	Xe khẩn cấp
+323	Còi xe cảnh sát
+324	Còi xe cứu thương
+325	Còi xe cứu hỏa
+326	Xe máy
+327	Tiếng ồn giao thông đường bộ
+328	Âm thanh đường sắt
+329	Tàu hỏa
+330	Tiếng còi rít tàu hỏa
+331	Tiếng còi hơi tàu hỏa
+332	Toa tàu hỏa
+333	Tiếng bánh tàu rít
+334	Tàu điện ngầm
+335	Phương tiện bay
+336	Động cơ máy bay
+337	Động cơ phản lực
+338	Tiếng cánh quạt
+339	Máy bay trực thăng
+340	Máy bay cánh cố định
+341	Xe đạp
+342	Ván trượt
+343	Động cơ
+344	Động cơ nhỏ, âm cao
+345	Máy khoan nha khoa
+346	Máy cắt cỏ
+347	Cưa xích
+348	Động cơ cỡ vừa, âm trung
+349	Động cơ lớn, âm trầm
+350	Tiếng động cơ gõ
+351	Tiếng khởi động động cơ
+352	Tiếng động cơ chạy không tải
+353	Tiếng tăng ga, rú ga
+354	Tiếng cửa
+355	Chuông cửa
+356	Tiếng chuông kính coong
+357	Tiếng cửa trượt
+358	Tiếng sập mạnh
+359	Tiếng gõ
+360	Tiếng gõ nhẹ
+361	Tiếng cót két nhẹ
+362	Tiếng mở hoặc đóng tủ
+363	Tiếng mở hoặc đóng ngăn kéo
+364	Tiếng chén đĩa, nồi chảo
+365	Tiếng dao, thìa, nĩa
+366	Tiếng băm, thái thức ăn
+367	Tiếng chiên thức ăn
+368	Lò vi sóng
+369	Máy xay sinh tố
+370	Vòi nước
+371	Tiếng xả nước hoặc rửa trong bồn
+372	Tiếng xả nước hoặc rửa bồn tắm
+373	Máy sấy tóc
+374	Tiếng xả nước bồn cầu
+375	Bàn chải đánh răng
+376	Bàn chải đánh răng điện
+377	Máy hút bụi
+378	Tiếng kéo khóa áo
+379	Tiếng chìa khóa leng keng
+380	Tiếng đồng xu rơi
+381	Tiếng kéo cắt
+382	Máy cạo râu điện
+383	Tiếng xào bài
+384	Tiếng đánh máy
+385	Máy đánh chữ
+386	Tiếng gõ bàn phím máy tính
+387	Tiếng viết
+388	Tiếng báo động
+389	Điện thoại
+390	Tiếng chuông điện thoại
+391	Nhạc chuông
+392	Tiếng bấm số điện thoại
+393	Âm mời quay số
+394	Âm báo máy bận
+395	Đồng hồ báo thức
+396	Tiếng còi hú
+397	Còi báo động dân sự
+398	Tiếng còi điện
+399	Thiết bị báo khói
+400	Chuông báo cháy
+401	Còi tàu báo sương mù
+402	Tiếng còi rít
+403	Còi hơi nước
+404	Cơ cấu máy
+405	Tiếng bánh cóc và lẫy
+406	Đồng hồ
+407	Tiếng tích
+408	Tiếng tích tắc
+409	Bánh răng
+410	Ròng rọc
+411	Máy may
+412	Quạt cơ
+413	Máy điều hòa
+414	Máy tính tiền
+415	Máy in
+416	Máy ảnh
+417	Máy ảnh phản xạ ống kính đơn
+418	Dụng cụ
+419	Tiếng búa
+420	Máy khoan đục bê tông
+421	Tiếng cưa
+422	Tiếng giũa
+423	Tiếng chà nhám
+424	Dụng cụ chạy điện hoặc động cơ
+425	Máy khoan
+426	Tiếng nổ
+427	Tiếng súng
+428	Tiếng súng máy
+429	Tiếng loạt súng
+430	Tiếng pháo binh
+431	Tiếng súng đồ chơi nổ hạt
+432	Tiếng pháo hoa
+433	Tiếng pháo nổ
+434	Tiếng bụp, bật nổ
+435	Tiếng phun trào
+436	Tiếng nổ ầm
+437	Âm thanh từ gỗ
+438	Tiếng chặt
+439	Tiếng gỗ tách dăm
+440	Tiếng nứt rắc
+441	Âm thanh thủy tinh
+442	Tiếng va leng keng
+443	Tiếng vỡ tan
+444	Âm thanh chất lỏng
+445	Tiếng nước văng, bắn tóe
+446	Tiếng chất lỏng sóng sánh
+447	Tiếng lép nhép ướt
+448	Tiếng nhỏ giọt
+449	Tiếng rót
+450	Tiếng nước chảy rỉ rả
+451	Tiếng nước tuôn mạnh
+452	Tiếng đổ đầy chất lỏng
+453	Tiếng phun
+454	Tiếng bơm chất lỏng
+455	Tiếng khuấy
+456	Tiếng sôi
+457	Tín hiệu định vị bằng âm
+458	Tiếng mũi tên
+459	Tiếng vút qua
+460	Tiếng va đập trầm
+461	Tiếng cộc trầm
+462	Máy lên dây điện tử
+463	Thiết bị hiệu ứng âm thanh
+464	Hiệu ứng nhân giọng
+465	Tiếng bóng rổ đập sàn
+466	Tiếng đập mạnh
+467	Tiếng tát, vỗ đét
+468	Tiếng quất, vụt
+469	Tiếng va đập, đổ vỡ
+470	Tiếng gãy vỡ
+471	Tiếng nảy
+472	Tiếng roi quất
+473	Tiếng phần vật liệu đập phật phật
+474	Tiếng cào
+475	Tiếng cạo
+476	Tiếng cọ xát
+477	Tiếng lăn
+478	Tiếng nghiền nát
+479	Tiếng vo nhàu, sột soạt
+480	Tiếng xé
+481	Tiếng bíp điện tử
+482	Tiếng pính cao
+483	Tiếng chuông đinh ngắn
+484	Tiếng kim loại va choang
+485	Tiếng rít chói tai
+486	Tiếng kẽo kẹt
+487	Tiếng xào xạc
+488	Tiếng máy quay vù vù
+489	Tiếng loảng xoảng
+490	Tiếng xèo xèo
+491	Tiếng bấm lách cách
+492	Tiếng lộc cộc liên tiếp
+493	Tiếng ầm ì
+494	Tiếng tõm
+495	Tiếng leng keng nhẹ
+496	Tiếng ù đều
+497	Tiếng vút cao, sắc
+498	Tiếng boong đàn hồi
+499	Tiếng giòn rộp
+500	Im lặng
+501	Sóng hình sin
+502	Âm bội
+503	Âm quét đổi tần số
+504	Hiệu ứng âm thanh
+505	Xung âm
+506	Trong phòng nhỏ
+507	Trong phòng lớn hoặc hội trường
+508	Trong không gian công cộng
+509	Ngoài trời, khu đô thị hoặc công trình
+510	Ngoài trời, nông thôn hoặc thiên nhiên
+511	Âm vang dội
+512	Tiếng vọng
+513	Tiếng nhiễu
+514	Tiếng ồn môi trường
+515	Nhiễu rè
+516	Tiếng ù do điện lưới
+517	Âm méo
+518	Âm phản hồi giọng nói trong tai nghe
+519	Tập hợp âm thanh hỗn tạp
+520	Nhiễu trắng
+521	Nhiễu hồng
+522	Tiếng dội theo nhịp
+523	Tiếng rung
+524	Âm thanh ti vi
+525	Âm thanh đài phát thanh
+526	Bản ghi âm hiện trường
